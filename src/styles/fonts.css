@@ -1,0 +1,23 @@
+:root {
+  /* فونت فارسی سایت — برای تغییر فونت، نام فونت دلخواهت را اینجا جایگزین کن */
+  --font-fa: 'Vazirmatn', 'Yekan Bakh', system-ui, sans-serif;
+
+  /* فونت انگلیسی تیترهای نمایشی بزرگ */
+  --font-en-display: 'Inter', system-ui, sans-serif;
+
+  /* فونت انگلیسی برچسب‌های فنی و کدها */
+  --font-en-mono: 'IBM Plex Mono', monospace;
+}
+
+/*
+  راهنمای اتصال فونت اختصاصی (مثل یکان بخ):
+  فایل فونت را در پوشه public/assets/fonts/ قرار بده و بخش زیر را از حالت کامنت خارج کن:
+
+  @font-face {
+    font-family: 'Yekan Bakh';
+    src: url('/assets/fonts/YekanBakh-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+*/
