@@ -1,0 +1,126 @@
+{
+  "site": {
+    "brandWordmark": "ALI",
+    "firstNameEn": "ALI",
+    "lastNameEn": "AHMADIAN",
+    "fullNameFa": "علی احمدیان",
+    "location": "اصفهان، ایران",
+    "statusText": "آماده همکاری · مدیریت بازاریابی و استودیو",
+    "portraitPath": "./assets/images/portrait.png",
+    "resumePath": "./assets/resume/ali-ahmadian-resume.pdf"
+  },
+  "splash": {
+    "enabled": true,
+    "topRoles": [
+      "استراتژیست محتوا و بازاریابی",
+      "کارگردان فنی و تدوینگر ارشد",
+      "معمار اتوماسیون و هوش مصنوعی"
+    ],
+    "subtitleEn": "CONTENT & MARKETING STRATEGIST  •  SENIOR VIDEO DIRECTOR  •  AI & AUTOMATION",
+    "skipHint": "برای عبور کلیک کنید"
+  },
+  "nav": {
+    "links": [
+      { "label": "خانه", "href": "#hero" },
+      { "label": "نمونه کارها", "href": "#works" },
+      { "label": "اتوماسیون و AI", "href": "#automation" },
+      { "label": "سوابق", "href": "#experience" }
+    ],
+    "ctaLabel": "تماس با من",
+    "ctaHref": "#contact"
+  },
+  "hero": {
+    "roles": [
+      "مدیر بازاریابی و استراتژیست محتوا",
+      "کارگردان فنی و تدوینگر ارشد",
+      "معمار اتوماسیون AI"
+    ],
+    "headline": "ترکیب هنر تصویر و کارگردانی با سیستم‌سازی و هوش مصنوعی.",
+    "summary": "بیش از ۷ سال تجربه اجرایی در تولید محتوا، تدوین، موشن‌گرافیک و راه‌اندازی استودیو؛ همراه با طراحی استراتژی بازاریابی، آموزش تیم و ساخت سیستم‌های اتوماسیون و ایجنت‌های AI.",
+    "quickSocials": [
+      { "label": "لینکدین", "href": "https://linkedin.com" },
+      { "label": "آپارات", "href": "https://www.aparat.com/ali.ahmadion" },
+      { "label": "تلگرام", "href": "https://t.me" },
+      { "label": "اینستاگرام", "href": "https://instagram.com" }
+    ],
+    "widgets": {
+      "show3DDeck": true,
+      "showLivePad": true
+    },
+    "deckItems": [
+      {
+        "code": "01",
+        "enTitle": "VIDEO & MOTION",
+        "faTitle": "تدوین، موشن و شوریل",
+        "summary": "تولید بیش از ۱۰۰۰ ریلز و ویدیوی تبلیغاتی با ریتم مهندسی‌شده برای افزایش نرخ ماندگاری مخاطب.",
+        "ctaLabel": "مشاهده نمونه کارها",
+        "href": "#works"
+      },
+      {
+        "code": "02",
+        "enTitle": "STUDIO & LIVE",
+        "faTitle": "استودیو، نور و اجرای لایو",
+        "summary": "طراحی دکور، نورپردازی سینمایی و کارگردانی فنی وبینارها و سمینارها با سوئیچر و OBS.",
+        "ctaLabel": "مشاهده تجهیزات و اجرا",
+        "href": "#studio"
+      },
+      {
+        "code": "03",
+        "enTitle": "AI & AUTOMATION",
+        "faTitle": "اتوماسیون n8n و ایجنت‌ها",
+        "summary": "اتصال تلگرام، واتساپ و اینستاگرام به ایجنت‌های هوشمند، CRM، نوشن و گوگل شیتس.",
+        "ctaLabel": "بررسی معماری AI",
+        "href": "#automation"
+      },
+      {
+        "code": "04",
+        "enTitle": "STRATEGY & TEAM",
+        "faTitle": "استراتژی محتوا و تیم‌سازی",
+        "summary": "راه‌اندازی تیم تولید از صفر، تربیت نیرو و همسوسازی تقویم محتوایی با قیف فروش.",
+        "ctaLabel": "سوابق و مهارت‌ها",
+        "href": "#experience"
+      }
+    ],
+    "livePadItems": [
+      {
+        "tag": "WORKFLOW // 01",
+        "title": "سیستم جذب و پیگیری لید هوشمند",
+        "lines": [
+          "ورودی: دایرکت اینستاگرام، تلگرام و فرم وب",
+          "پردازش: ورک‌فلو n8n + ایجنت تحلیلگر AI",
+          "خروجی: ثبت در CRM، گوگل شیتس و پیگیری خودکار"
+        ],
+        "stamp": "اجرا شد · VERIFIED"
+      },
+      {
+        "tag": "STRATEGY // 02",
+        "title": "استانداردسازی واحد تولید محتوا",
+        "lines": [
+          "چالش: ناهماهنگی تیم، افت کیفیت و کندی انتشار",
+          "راهکار: ستاپ استودیو، آموزش نیرو و تقویم محتوا",
+          "نتیجه: تولید مستمر ریلزها با هویت بصری یکپارچه"
+        ],
+        "stamp": "تایید شده · ACTIVE"
+      },
+      {
+        "tag": "AI MEDIA // 03",
+        "title": "تولید رسانه نسل جدید با هوش مصنوعی",
+        "lines": [
+          "ابزارها: تولید تصویر و ویدیو با AI + افترافکت",
+          "هدف: کاهش هزینه ساخت و افزایش سرعت کمپین",
+          "خروجی: ویدیوهای تبلیغاتی متمایز و مقیاس‌پذیر"
+        ],
+        "stamp": "آماده اجرا · LIVE"
+      }
+    ]
+  },
+  "metrics": [
+    { "value": "+1000", "label": "ریلز و محتوای ویدیویی تولیدشده" },
+    { "value": "+7", "label": "سال تجربه تخصصی و اجرایی" },
+    { "value": "100%", "label": "راه‌اندازی استودیو، آموزش تیم و اتوماسیون" }
+  ],
+  "contact": {
+    "phone": "09032432877",
+    "email": "mc.jazb@gmail.com"
+  }
+}

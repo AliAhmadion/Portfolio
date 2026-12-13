@@ -1,0 +1,226 @@
+/* =========================================
+   THEME TOKENS & DIAGONAL DIVIDERS
+========================================= */
+:root {
+  --bg-cream: #f6f4f0;
+  --bg-paper: #efe9df;
+  --bg-obsidian: #0e0e11;
+  --ink-dark: #171412;
+  --ink-muted: #6b6561;
+  --accent-orange: #ff4829;
+}
+
+.font-en-display {
+  font-family: var(--font-en-display);
+}
+
+.font-en-mono {
+  font-family: var(--font-en-mono);
+}
+
+/* Disable default cursor on desktop fine pointers when custom cursor is active */
+@media (hover: hover) and (pointer: fine) {
+  body.ea-has-cursor,
+  body.ea-has-cursor a,
+  body.ea-has-cursor button {
+    cursor: none !important;
+  }
+}
+
+/* =========================================
+   ROLLING NAV LINK (Elias Style)
+========================================= */
+.ea-roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.4;
+}
+
+.ea-roll > span {
+  display: inline-block;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ea-roll::after {
+  content: attr(data-text);
+  position: absolute;
+  inset-inline-start: 0;
+  top: 100%;
+  color: var(--accent-orange);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ea-roll:hover > span,
+.ea-roll:hover::after {
+  transform: translateY(-100%);
+}
+
+/* =========================================
+   INK BUTTON (Flood from Circle)
+========================================= */
+.ea-ink-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(23, 20, 18, 0.22);
+  background: transparent;
+  color: var(--ink-dark);
+  padding: 0.4rem 1.2rem 0.4rem 0.45rem;
+  overflow: hidden;
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.ea-ink-btn--dark {
+  border-color: rgba(246, 244, 240, 0.26);
+  color: var(--bg-cream);
+}
+
+.ea-ink-btn__flood {
+  position: absolute;
+  left: 0.45rem;
+  top: 50%;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  background: var(--ink-dark);
+  transform: translateY(-50%) scale(0.05);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+}
+
+.ea-ink-btn--dark .ea-ink-btn__flood {
+  background: var(--accent-orange);
+}
+
+.ea-ink-btn:hover .ea-ink-btn__flood {
+  transform: translateY(-50%) scale(14);
+}
+
+.ea-ink-btn:hover {
+  color: var(--bg-cream);
+  border-color: var(--ink-dark);
+}
+
+.ea-ink-btn--dark:hover {
+  border-color: var(--accent-orange);
+}
+
+.ea-ink-btn__disc {
+  position: relative;
+  z-index: 2;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  background: var(--accent-orange);
+  color: var(--bg-cream);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.ea-ink-btn--dark:hover .ea-ink-btn__disc {
+  background: var(--ink-dark);
+  color: var(--bg-cream);
+}
+
+.ea-ink-btn__arrow-main,
+.ea-ink-btn__arrow-alt {
+  position: absolute;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ea-ink-btn__arrow-alt {
+  transform: translate(140%, 140%);
+}
+
+.ea-ink-btn:hover .ea-ink-btn__arrow-main {
+  transform: translate(-140%, -140%);
+}
+
+.ea-ink-btn:hover .ea-ink-btn__arrow-alt {
+  transform: translate(0, 0);
+}
+
+/* =========================================
+   HERO GIANT OUTLINE TEXT (Spotlight Twin)
+========================================= */
+.ea-outline-orange {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--accent-orange);
+}
+
+.ea-outline-dark {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--ink-dark);
+}
+
+/* =========================================
+   3D SHOWCASE DECK (Modular Hero Widget 1)
+========================================= */
+.ea-deck-stage {
+  perspective: 1000px;
+}
+
+.ea-deck-card {
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ea-deck-cover {
+  transform-origin: right center;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ea-deck-card:hover .ea-deck-cover {
+  transform: rotateY(16deg);
+}
+
+.ea-deck-card[data-open="true"] .ea-deck-cover {
+  transform: rotateY(125deg);
+}
+
+/* =========================================
+   LIVE STATUS PULSE & CARET
+========================================= */
+@keyframes ea-pulse-dot {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 72, 41, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(255, 72, 41, 0);
+  }
+}
+
+.ea-live-dot {
+  animation: ea-pulse-dot 2s infinite;
+}
+
+@keyframes ea-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.ea-caret {
+  animation: ea-blink 0.9s steps(1) infinite;
+}
+
+/* =========================================
+   DIAGONAL SECTION DIVIDERS (Morrow Style)
+========================================= */
+.ea-diagonal-to-dark {
+  clip-path: polygon(0 5vw, 100% 0, 100% 100%, 0 100%);
+  margin-top: -5vw;
+  padding-top: calc(5vw + 3rem);
+}
+
+@media (max-width: 768px) {
+  .ea-outline-orange,
+  .ea-outline-dark {
+    -webkit-text-stroke-width: 1.25px;
+  }
+}
